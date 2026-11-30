@@ -1,4 +1,4 @@
-<img src="https://github.com/khui0/flaggle/assets/101839505/74edb39b-2f66-4a2e-a203-722aeed80353" height=128>
+<img src="https://github.com/khui0/flaggle/assets/101839505/74edb39b-2f66-4a2e-a203-722aeed80353" height=72>
 
 # Flaggle
 
@@ -6,7 +6,7 @@
 ![GitHub code size in bytes](https://img.shields.io/github/languages/code-size/khui0/flaggle?color=%23366aed)
 ![Website](https://img.shields.io/website?url=https%3A%2F%2Fflaggle.kennyhui.dev%2F&color=%23366aed)
 
-### Play here: [flaggle.kennyhui.dev](https://flaggle.kennyhui.dev/)
+### [flaggle.kennyhui.dev](https://flaggle.kennyhui.dev/)
 
 Web-based flag recognition game with fuzzy search + keyboard shortcuts.
 
